@@ -1,0 +1,7503 @@
+{
+ "name": "linker_pc",
+ "original_sha256": "7a3bd700eb4e21f5dafd94b25f54600e6963c15d4cec2ddef76d3661ae524c31",
+ "original_size": 1163264,
+ "source_alias": "C:\\trees\\cod3-pc\\cod3-modtools\\cod3src",
+ "units": [
+  {
+   "source": "src/cgame/cg_effects_load_obj.cpp",
+   "cwd": "src/cgame",
+   "file": ".\\cg_effects_load_obj.cpp",
+   "obj": "01_cg_effects_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/qcommon/com_bsp_load_obj.cpp",
+   "cwd": "src/qcommon",
+   "file": ".\\com_bsp_load_obj.cpp",
+   "obj": "02_com_bsp_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/universal/com_sndalias_load_obj.cpp",
+   "cwd": "src/universal",
+   "file": ".\\com_sndalias_load_obj.cpp",
+   "obj": "03_com_sndalias_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/DynEntity/DynEntity_load_obj.cpp",
+   "cwd": "src/DynEntity",
+   "file": ".\\DynEntity_load_obj.cpp",
+   "obj": "04_DynEntity_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "linker/linker.cpp",
+   "cwd": "linker",
+   "file": ".\\linker.cpp",
+   "obj": "05_linker",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "linker/linker_mapents.cpp",
+   "cwd": "linker",
+   "file": ".\\linker_mapents.cpp",
+   "obj": "06_linker_mapents",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "linker/linker_pc/linker_pc.cpp",
+   "cwd": "linker/linker_pc",
+   "file": ".\\linker_pc.cpp",
+   "obj": "07_linker_pc",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/win32/snd_driver_load_obj.cpp",
+   "cwd": "src/win32",
+   "file": ".\\snd_driver_load_obj.cpp",
+   "obj": "08_snd_driver_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/win32/snd_driver.cpp",
+   "cwd": "src/win32",
+   "file": ".\\snd_driver.cpp",
+   "obj": "08b_snd_driver",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/universal/surfaceflags.cpp",
+   "cwd": "src/universal",
+   "file": ".\\surfaceflags.cpp",
+   "obj": "09_surfaceflags",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon"
+   ]
+  },
+  {
+   "source": "src/qcommon/threads.cpp",
+   "cwd": "src/qcommon",
+   "file": ".\\threads.cpp",
+   "obj": "10_threads",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon"
+   ]
+  },
+  {
+   "source": "src/xanim/xanim_load_obj.cpp",
+   "cwd": "src/xanim",
+   "file": ".\\xanim_load_obj.cpp",
+   "obj": "11_xanim_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/xanim/xmodel_load_obj.cpp",
+   "cwd": "src/xanim",
+   "file": ".\\xmodel_load_obj.cpp",
+   "obj": "12_xmodel_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/xanim/xmodel_load_phys_collmap.cpp",
+   "cwd": "src/xanim",
+   "file": ".\\xmodel_load_phys_collmap.cpp",
+   "obj": "13_xmodel_load_phys_collmap",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/src/xanim",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/xanim/xmodel_utils.cpp",
+   "cwd": "src/xanim",
+   "file": ".\\xmodel_utils.cpp",
+   "obj": "14_xmodel_utils",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/database/db_assetnames.cpp",
+   "cwd": "src/database",
+   "file": ".\\db_assetnames.cpp",
+   "obj": "15_db_assetnames",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/database/db_file_save.cpp",
+   "cwd": "src/database",
+   "file": ".\\db_file_save.cpp",
+   "obj": "16_db_file_save",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/database/db_save.cpp",
+   "cwd": "src/database",
+   "file": ".\\db_save.cpp",
+   "obj": "17_db_save",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/database/db_endian_pc.cpp",
+   "cwd": "src/database",
+   "file": ".\\db_endian_pc.cpp",
+   "obj": "17b_db_endian_pc",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/database/db_stream_save.cpp",
+   "cwd": "src/database",
+   "file": ".\\db_stream_save.cpp",
+   "obj": "18_db_stream_save",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_bsp_load_obj.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_bsp_load_obj.cpp",
+   "obj": "19_r_bsp_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_font_load_obj.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_font_load_obj.cpp",
+   "obj": "20_r_font_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_draw_bsp.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_draw_bsp.cpp",
+   "obj": "19b_r_draw_bsp",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_image_load_common.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_image_load_common.cpp",
+   "obj": "21_r_image_load_common",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_image_load_obj.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_image_load_obj.cpp",
+   "obj": "22_r_image_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_image_wavelet.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_image_wavelet.cpp",
+   "obj": "23_r_image_wavelet",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_imagedecode.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_imagedecode.cpp",
+   "obj": "24_r_imagedecode",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_light_load_obj.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_light_load_obj.cpp",
+   "obj": "25_r_light_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_material_consts.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_material_consts.cpp",
+   "obj": "26_r_material_consts",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_material_load_obj.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_material_load_obj.cpp",
+   "obj": "27_r_material_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_material_override.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_material_override.cpp",
+   "obj": "28_r_material_override",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_outdoor.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_outdoor.cpp",
+   "obj": "29_r_outdoor",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_pixelcost_load_obj.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_pixelcost_load_obj.cpp",
+   "obj": "30_r_pixelcost_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_reflection_probe.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_reflection_probe.cpp",
+   "obj": "31_r_reflection_probe",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_sky.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_sky.cpp",
+   "obj": "32_r_sky",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_sky_load_obj.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_sky_load_obj.cpp",
+   "obj": "33_r_sky_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_staticmodel_load_obj.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_staticmodel_load_obj.cpp",
+   "obj": "34_r_staticmodel_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_staticmodelcache_load_obj.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_staticmodelcache_load_obj.cpp",
+   "obj": "35_r_staticmodelcache_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_utils.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_utils.cpp",
+   "obj": "36_r_utils",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_water_load_obj.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_water_load_obj.cpp",
+   "obj": "37_r_water_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_xsurface.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_xsurface.cpp",
+   "obj": "38_r_xsurface",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/r_xsurface_load_obj.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\r_xsurface_load_obj.cpp",
+   "obj": "39_r_xsurface_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/gfx_d3d/rb_light.cpp",
+   "cwd": "src/gfx_d3d",
+   "file": ".\\rb_light.cpp",
+   "obj": "40_rb_light",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/botlib/l_memory.cpp",
+   "cwd": "src/botlib",
+   "file": ".\\l_memory.cpp",
+   "obj": "41_l_memory",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/botlib/l_precomp.cpp",
+   "cwd": "src/botlib",
+   "file": ".\\l_precomp.cpp",
+   "obj": "42_l_precomp",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/botlib/l_script.cpp",
+   "cwd": "src/botlib",
+   "file": ".\\l_script.cpp",
+   "obj": "43_l_script",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/ui/ui_expressions_obj.cpp",
+   "cwd": "src/ui",
+   "file": ".\\ui_expressions_obj.cpp",
+   "obj": "44_ui_expressions_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/ui/ui_shared_obj.cpp",
+   "cwd": "src/ui",
+   "file": ".\\ui_shared_obj.cpp",
+   "obj": "45_ui_shared_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/ui/ui_utils.cpp",
+   "cwd": "src/ui",
+   "file": ".\\ui_utils.cpp",
+   "obj": "46_ui_utils",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/bgame/bg_weapons_load_obj.cpp",
+   "cwd": "src/bgame",
+   "file": ".\\bg_weapons_load_obj.cpp",
+   "obj": "48_bg_weapons_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/game/g_bsp.cpp",
+   "cwd": "src/game",
+   "file": ".\\g_bsp.cpp",
+   "obj": "48b_g_bsp",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/game/g_load_utils.cpp",
+   "cwd": "src/game",
+   "file": ".\\g_load_utils.cpp",
+   "obj": "49_g_load_utils",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/game/g_weapon_load_obj.cpp",
+   "cwd": "src/game",
+   "file": ".\\g_weapon_load_obj.cpp",
+   "obj": "50_g_weapon_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/game/pathnode_load_obj.cpp",
+   "cwd": "src/game",
+   "file": ".\\pathnode_load_obj.cpp",
+   "obj": "51_pathnode_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/game/g_scr_load_obj.cpp",
+   "cwd": "src/game",
+   "file": ".\\g_scr_load_obj.cpp",
+   "obj": "51b_g_scr_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/stringed/stringed_hooks.cpp",
+   "cwd": "src/stringed",
+   "file": ".\\stringed_hooks.cpp",
+   "obj": "52_stringed_hooks",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/stringed/stringed_ingame.cpp",
+   "cwd": "src/stringed",
+   "file": ".\\stringed_ingame.cpp",
+   "obj": "54_stringed_ingame",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/stringed/stringed_interface.cpp",
+   "cwd": "src/stringed",
+   "file": ".\\stringed_interface.cpp",
+   "obj": "53_stringed_interface",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/EffectsCore/fx_convert.cpp",
+   "cwd": "src/EffectsCore",
+   "file": ".\\fx_convert.cpp",
+   "obj": "55_fx_convert",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/EffectsCore/fx_load_obj.cpp",
+   "cwd": "src/EffectsCore",
+   "file": ".\\fx_load_obj.cpp",
+   "obj": "55b_fx_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/EffectsCore/FxCurve.cpp",
+   "cwd": "src/EffectsCore",
+   "file": ".\\FxCurve.cpp",
+   "obj": "56_FxCurve",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/EffectsCore/FxCurve_load_obj.cpp",
+   "cwd": "src/EffectsCore",
+   "file": ".\\FxCurve_load_obj.cpp",
+   "obj": "57_FxCurve_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/qcommon/cm_load_obj.cpp",
+   "cwd": "src/qcommon",
+   "file": ".\\cm_load_obj.cpp",
+   "obj": "58_cm_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/qcommon/cm_mesh.cpp",
+   "cwd": "src/qcommon",
+   "file": ".\\cm_mesh.cpp",
+   "obj": "59_cm_mesh",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/qcommon/cm_staticmodel_load_obj.cpp",
+   "cwd": "src/qcommon",
+   "file": ".\\cm_staticmodel_load_obj.cpp",
+   "obj": "60_cm_staticmodel_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/qcommon/cm_test.cpp",
+   "cwd": "src/qcommon",
+   "file": ".\\cm_test.cpp",
+   "obj": "61_cm_test",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/qcommon/cm_trace.cpp",
+   "cwd": "src/qcommon",
+   "file": ".\\cm_trace.cpp",
+   "obj": "62_cm_trace",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/qcommon/cm_tracebox.cpp",
+   "cwd": "src/qcommon",
+   "file": ".\\cm_tracebox.cpp",
+   "obj": "63_cm_tracebox",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/universal/aabbtree.cpp",
+   "cwd": "src/universal",
+   "file": ".\\aabbtree.cpp",
+   "obj": "64_aabbtree",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/universal/com_math.cpp",
+   "cwd": "src/universal",
+   "file": ".\\com_math.cpp",
+   "obj": "65_com_math",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/universal/com_pack.cpp",
+   "cwd": "src/universal",
+   "file": ".\\com_pack.cpp",
+   "obj": "66_com_pack",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/universal/eval.cpp",
+   "cwd": "src/universal",
+   "file": ".\\eval.cpp",
+   "obj": "67_eval",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/physics/ode/src/mass.cpp",
+   "cwd": "src/physics/ode",
+   "file": "src\\mass.cpp",
+   "obj": "ode-0.5/mass",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TP",
+    "/O2",
+    "/Oy-",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/EHsc",
+    "/DWIN32",
+    "/D_CONSOLE"
+   ],
+   "include": [
+    "{src}/src/physics/ode/include",
+    "{src}/libs/common"
+   ]
+  },
+  {
+   "source": "src/physics/ode/src/matrix.cpp",
+   "cwd": "src/physics/ode",
+   "file": "src\\matrix.cpp",
+   "obj": "ode-0.5/matrix",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TP",
+    "/O2",
+    "/Oy-",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/EHsc",
+    "/DWIN32",
+    "/D_CONSOLE"
+   ],
+   "include": [
+    "{src}/src/physics/ode/include",
+    "{src}/libs/common"
+   ]
+  },
+  {
+   "source": "src/physics/ode/src/fastdot.cpp",
+   "cwd": "src/physics/ode",
+   "file": "src\\fastdot.cpp",
+   "obj": "ode-0.5/fastdot",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TP",
+    "/O2",
+    "/Oy-",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/EHsc",
+    "/DWIN32",
+    "/D_CONSOLE"
+   ],
+   "include": [
+    "{src}/src/physics/ode/include",
+    "{src}/libs/common"
+   ]
+  },
+  {
+   "source": "src/physics/ode/src/fastlsolve.cpp",
+   "cwd": "src/physics/ode",
+   "file": "src\\fastlsolve.cpp",
+   "obj": "ode-0.5/fastlsolve",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TP",
+    "/O2",
+    "/Oy-",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/EHsc",
+    "/DWIN32",
+    "/D_CONSOLE"
+   ],
+   "include": [
+    "{src}/src/physics/ode/include",
+    "{src}/libs/common"
+   ]
+  },
+  {
+   "source": "src/physics/ode/src/fastltsolve.cpp",
+   "cwd": "src/physics/ode",
+   "file": "src\\fastltsolve.cpp",
+   "obj": "ode-0.5/fastltsolve",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TP",
+    "/O2",
+    "/Oy-",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/EHsc",
+    "/DWIN32",
+    "/D_CONSOLE"
+   ],
+   "include": [
+    "{src}/src/physics/ode/include",
+    "{src}/libs/common"
+   ]
+  },
+  {
+   "source": "src/physics/physpreset_load_obj.cpp",
+   "cwd": "src/physics",
+   "file": ".\\physpreset_load_obj.cpp",
+   "obj": "68_physpreset_load_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/qcommon/com_bsp.cpp",
+   "cwd": "src/qcommon",
+   "file": ".\\com_bsp.cpp",
+   "obj": "68b_com_bsp",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/universal/com_loadutils.cpp",
+   "cwd": "src/universal",
+   "file": ".\\com_loadutils.cpp",
+   "obj": "69_com_loadutils",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/universal/com_stringtable_obj.cpp",
+   "cwd": "src/universal",
+   "file": ".\\com_stringtable_obj.cpp",
+   "obj": "70_com_stringtable_obj",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ]
+  },
+  {
+   "source": "src/universal/q_shared.cpp",
+   "cwd": "src/universal",
+   "file": ".\\q_shared.cpp",
+   "obj": "71_q_shared",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/universal/assertive.cpp",
+   "cwd": "src/universal",
+   "file": ".\\assertive.cpp",
+   "obj": "72_assertive",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/universal/q_parse.cpp",
+   "cwd": "src/universal",
+   "file": ".\\q_parse.cpp",
+   "obj": "73_q_parse",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/universal/com_memory.cpp",
+   "cwd": "src/universal",
+   "file": ".\\com_memory.cpp",
+   "obj": "74_com_memory",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/universal/com_files.cpp",
+   "cwd": "src/universal",
+   "file": ".\\com_files.cpp",
+   "obj": "75_com_files",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common",
+    "{src_inc}/third_party/zlib-1.1.4",
+    "{src_inc}/third_party/minizip-0.15"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/qcommon/md4.cpp",
+   "cwd": "src/qcommon",
+   "file": ".\\md4.cpp",
+   "obj": "76_md4",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/database/db_stringtable_save.cpp",
+   "cwd": "src/database",
+   "file": ".\\db_stringtable_save.cpp",
+   "obj": "77_db_stringtable_save",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/universal/com_shared.cpp",
+   "cwd": "src/universal",
+   "file": ".\\com_shared.cpp",
+   "obj": "78_com_shared",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/universal/com_math_anglevectors.cpp",
+   "cwd": "src/universal",
+   "file": ".\\com_math_anglevectors.cpp",
+   "obj": "79_com_math_anglevectors",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/script/scr_stringlist.cpp",
+   "cwd": "src/script",
+   "file": ".\\scr_stringlist.cpp",
+   "obj": "80_scr_stringlist",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/database/db_linker.cpp",
+   "cwd": "src/database",
+   "file": ".\\db_linker.cpp",
+   "obj": "81_db_linker",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/universal/dvar.cpp",
+   "cwd": "src/universal",
+   "file": ".\\dvar.cpp",
+   "obj": "82_dvar",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/win32/win_shared.cpp",
+   "cwd": "src/win32",
+   "file": ".\\win_shared.cpp",
+   "obj": "83_win_shared",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "common/bspfile.cpp",
+   "cwd": "common",
+   "file": ".\\bspfile.cpp",
+   "obj": "84_bspfile",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "common/map_parse.cpp",
+   "cwd": "common",
+   "file": ".\\map_parse.cpp",
+   "obj": "85_map_parse",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/cmdlib/cmdlib.cpp",
+   "cwd": "libs/cmdlib",
+   "file": ".\\cmdlib.cpp",
+   "obj": "84b_cmdlib",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "common/brush_edges.cpp",
+   "cwd": "common",
+   "file": ".\\brush_edges.cpp",
+   "obj": "86_brush_edges",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/database/db_auth.cpp",
+   "cwd": "src/database",
+   "file": ".\\db_auth.cpp",
+   "obj": "87_db_auth",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/database/db_stream.cpp",
+   "cwd": "src/database",
+   "file": ".\\db_stream.cpp",
+   "obj": "88_db_stream",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/script/scr_memorytree.cpp",
+   "cwd": "src/script",
+   "file": ".\\scr_memorytree.cpp",
+   "obj": "89_scr_memorytree",
+   "kind": "project",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/Zi",
+    "/Gy",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/EHsc",
+    "/O2",
+    "/Ob2",
+    "/GF",
+    "/MT",
+    "/GS",
+    "/DNDEBUG",
+    "/TP"
+   ],
+   "include": [
+    "{src_inc}",
+    "{src_inc}/src",
+    "{src_inc}/src/universal",
+    "{src_inc}/src/qcommon",
+    "{src_inc}/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/zlib/deflate.c",
+   "cwd": "src/zlib",
+   "file": "deflate.c",
+   "obj": "zlib-1.1.4/deflate",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Oy-",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/D_CONSOLE"
+   ],
+   "include": [
+    "{src}/src/zlib",
+    "{src}/libs/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/zlib/adler32.c",
+   "cwd": "src/zlib",
+   "file": "adler32.c",
+   "obj": "zlib-1.1.4/adler32",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/D_CONSOLE"
+   ],
+   "include": [
+    "{src}/src/zlib",
+    "{src}/libs/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/zlib/trees.c",
+   "cwd": "src/zlib",
+   "file": "trees.c",
+   "obj": "zlib-1.1.4/trees",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/D_CONSOLE"
+   ],
+   "include": [
+    "{src}/src/zlib",
+    "{src}/libs/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/zlib/zutil.c",
+   "cwd": "src/zlib",
+   "file": "zutil.c",
+   "obj": "zlib-1.1.4/zutil",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Oy-",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/D_CONSOLE"
+   ],
+   "include": [
+    "{src}/src/zlib",
+    "{src}/libs/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/zlib/inflate.c",
+   "cwd": "src/zlib",
+   "file": "inflate.c",
+   "obj": "zlib-1.1.4/inflate",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/D_CONSOLE"
+   ],
+   "include": [
+    "{src}/src/zlib",
+    "{src}/libs/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/zlib/infblock.c",
+   "cwd": "src/zlib",
+   "file": "infblock.c",
+   "obj": "zlib-1.1.4/infblock",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/D_CONSOLE"
+   ],
+   "include": [
+    "{src}/src/zlib",
+    "{src}/libs/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/zlib/infcodes.c",
+   "cwd": "src/zlib",
+   "file": "infcodes.c",
+   "obj": "zlib-1.1.4/infcodes",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/D_CONSOLE"
+   ],
+   "include": [
+    "{src}/src/zlib",
+    "{src}/libs/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/zlib/inftrees.c",
+   "cwd": "src/zlib",
+   "file": "inftrees.c",
+   "obj": "zlib-1.1.4/inftrees",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/D_CONSOLE"
+   ],
+   "include": [
+    "{src}/src/zlib",
+    "{src}/libs/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/zlib/infutil.c",
+   "cwd": "src/zlib",
+   "file": "infutil.c",
+   "obj": "zlib-1.1.4/infutil",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/D_CONSOLE"
+   ],
+   "include": [
+    "{src}/src/zlib",
+    "{src}/libs/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/zlib/inffast.c",
+   "cwd": "src/zlib",
+   "file": "inffast.c",
+   "obj": "zlib-1.1.4/inffast",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/D_CONSOLE"
+   ],
+   "include": [
+    "{src}/src/zlib",
+    "{src}/libs/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "src/minizip/unzip.c",
+   "cwd": "src/minizip",
+   "file": "unzip.c",
+   "obj": "minizip-0.15/unzip",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/D_CONSOLE",
+    "/DNDEBUG"
+   ],
+   "include": [
+    "{src}/src/minizip",
+    "{src}/src/zlib",
+    "{src}/libs/common"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/hashes/sha2/sha256.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\hashes\\sha2\\sha256.c",
+   "obj": "libtomcrypt-1.17/sha256",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/rsa/rsa_import.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\rsa\\rsa_import.c",
+   "obj": "libtomcrypt-1.17/rsa_import",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/rsa/rsa_free.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\rsa\\rsa_free.c",
+   "obj": "libtomcrypt-1.17/rsa_free",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/rsa/rsa_sign_hash.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\rsa\\rsa_sign_hash.c",
+   "obj": "libtomcrypt-1.17/rsa_sign_hash",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/misc/crypt/crypt_find_hash.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\misc\\crypt\\crypt_find_hash.c",
+   "obj": "libtomcrypt-1.17/crypt_find_hash",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/misc/crypt/crypt_find_prng.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\misc\\crypt\\crypt_find_prng.c",
+   "obj": "libtomcrypt-1.17/crypt_find_prng",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/misc/crypt/crypt_register_prng.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\misc\\crypt\\crypt_register_prng.c",
+   "obj": "libtomcrypt-1.17/crypt_register_prng",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/prngs/sprng.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\prngs\\sprng.c",
+   "obj": "libtomcrypt-1.17/sprng",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/misc/crypt/crypt_register_hash.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\misc\\crypt\\crypt_register_hash.c",
+   "obj": "libtomcrypt-1.17/crypt_register_hash",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/math/ltm_desc.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\math\\ltm_desc.c",
+   "obj": "libtomcrypt-1.17/ltm_desc",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/misc/crypt/crypt_unregister_prng.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\misc\\crypt\\crypt_unregister_prng.c",
+   "obj": "libtomcrypt-1.17/crypt_unregister_prng",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/misc/crypt/crypt_unregister_hash.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\misc\\crypt\\crypt_unregister_hash.c",
+   "obj": "libtomcrypt-1.17/crypt_unregister_hash",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/misc/crypt/crypt_argchk.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\misc\\crypt\\crypt_argchk.c",
+   "obj": "libtomcrypt-1.17/crypt_argchk",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/math/multi.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\math\\multi.c",
+   "obj": "libtomcrypt-1.17/multi",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/sequence/der_decode_sequence_multi.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\sequence\\der_decode_sequence_multi.c",
+   "obj": "libtomcrypt-1.17/der_decode_sequence_multi",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/sequence/der_decode_sequence_ex.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\sequence\\der_decode_sequence_ex.c",
+   "obj": "libtomcrypt-1.17/der_decode_sequence_ex",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/pkcs1/pkcs_1_v1_5_encode.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\pkcs1\\pkcs_1_v1_5_encode.c",
+   "obj": "libtomcrypt-1.17/pkcs_1_v1_5_encode",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/sequence/der_encode_sequence_ex.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\sequence\\der_encode_sequence_ex.c",
+   "obj": "libtomcrypt-1.17/der_encode_sequence_ex",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/pkcs1/pkcs_1_pss_encode.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\pkcs1\\pkcs_1_pss_encode.c",
+   "obj": "libtomcrypt-1.17/pkcs_1_pss_encode",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/misc/crypt/crypt_hash_is_valid.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\misc\\crypt\\crypt_hash_is_valid.c",
+   "obj": "libtomcrypt-1.17/crypt_hash_is_valid",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/misc/crypt/crypt_prng_is_valid.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\misc\\crypt\\crypt_prng_is_valid.c",
+   "obj": "libtomcrypt-1.17/crypt_prng_is_valid",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/prngs/rng_get_bytes.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\prngs\\rng_get_bytes.c",
+   "obj": "libtomcrypt-1.17/rng_get_bytes",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/rsa/rsa_exptmod.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\rsa\\rsa_exptmod.c",
+   "obj": "libtomcrypt-1.17/rsa_exptmod",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/rsa/rsa_make_key.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\rsa\\rsa_make_key.c",
+   "obj": "libtomcrypt-1.17/rsa_make_key",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/choice/der_decode_choice.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\choice\\der_decode_choice.c",
+   "obj": "libtomcrypt-1.17/der_decode_choice",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/sequence/der_length_sequence.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\sequence\\der_length_sequence.c",
+   "obj": "libtomcrypt-1.17/der_length_sequence",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/utctime/der_decode_utctime.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\utctime\\der_decode_utctime.c",
+   "obj": "libtomcrypt-1.17/der_decode_utctime",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/utf8/der_length_utf8_string.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\utf8\\der_length_utf8_string.c",
+   "obj": "libtomcrypt-1.17/der_length_utf8_string",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/utf8/der_decode_utf8_string.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\utf8\\der_decode_utf8_string.c",
+   "obj": "libtomcrypt-1.17/der_decode_utf8_string",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/printable_string/der_length_printable_string.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\printable_string\\der_length_printable_string.c",
+   "obj": "libtomcrypt-1.17/der_length_printable_string",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/printable_string/der_decode_printable_string.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\printable_string\\der_decode_printable_string.c",
+   "obj": "libtomcrypt-1.17/der_decode_printable_string",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/ia5/der_length_ia5_string.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\ia5\\der_length_ia5_string.c",
+   "obj": "libtomcrypt-1.17/der_length_ia5_string",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/ia5/der_decode_ia5_string.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\ia5\\der_decode_ia5_string.c",
+   "obj": "libtomcrypt-1.17/der_decode_ia5_string",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/object_identifier/der_length_object_identifier.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\object_identifier\\der_length_object_identifier.c",
+   "obj": "libtomcrypt-1.17/der_length_object_identifier",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/object_identifier/der_decode_object_identifier.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\object_identifier\\der_decode_object_identifier.c",
+   "obj": "libtomcrypt-1.17/der_decode_object_identifier",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/octet/der_length_octet_string.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\octet\\der_length_octet_string.c",
+   "obj": "libtomcrypt-1.17/der_length_octet_string",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/octet/der_decode_octet_string.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\octet\\der_decode_octet_string.c",
+   "obj": "libtomcrypt-1.17/der_decode_octet_string",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/bit/der_length_bit_string.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\bit\\der_length_bit_string.c",
+   "obj": "libtomcrypt-1.17/der_length_bit_string",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/bit/der_decode_bit_string.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\bit\\der_decode_bit_string.c",
+   "obj": "libtomcrypt-1.17/der_decode_bit_string",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/short_integer/der_length_short_integer.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\short_integer\\der_length_short_integer.c",
+   "obj": "libtomcrypt-1.17/der_length_short_integer",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/short_integer/der_decode_short_integer.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\short_integer\\der_decode_short_integer.c",
+   "obj": "libtomcrypt-1.17/der_decode_short_integer",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/integer/der_length_integer.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\integer\\der_length_integer.c",
+   "obj": "libtomcrypt-1.17/der_length_integer",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/integer/der_decode_integer.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\integer\\der_decode_integer.c",
+   "obj": "libtomcrypt-1.17/der_decode_integer",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/boolean/der_length_boolean.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\boolean\\der_length_boolean.c",
+   "obj": "libtomcrypt-1.17/der_length_boolean",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/boolean/der_decode_boolean.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\boolean\\der_decode_boolean.c",
+   "obj": "libtomcrypt-1.17/der_decode_boolean",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/set/der_encode_setof.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\set\\der_encode_setof.c",
+   "obj": "libtomcrypt-1.17/der_encode_setof",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/set/der_encode_set.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\set\\der_encode_set.c",
+   "obj": "libtomcrypt-1.17/der_encode_set",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/utctime/der_encode_utctime.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\utctime\\der_encode_utctime.c",
+   "obj": "libtomcrypt-1.17/der_encode_utctime",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/utf8/der_encode_utf8_string.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\utf8\\der_encode_utf8_string.c",
+   "obj": "libtomcrypt-1.17/der_encode_utf8_string",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/printable_string/der_encode_printable_string.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\printable_string\\der_encode_printable_string.c",
+   "obj": "libtomcrypt-1.17/der_encode_printable_string",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/ia5/der_encode_ia5_string.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\ia5\\der_encode_ia5_string.c",
+   "obj": "libtomcrypt-1.17/der_encode_ia5_string",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/object_identifier/der_encode_object_identifier.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\object_identifier\\der_encode_object_identifier.c",
+   "obj": "libtomcrypt-1.17/der_encode_object_identifier",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/octet/der_encode_octet_string.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\octet\\der_encode_octet_string.c",
+   "obj": "libtomcrypt-1.17/der_encode_octet_string",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/bit/der_encode_bit_string.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\bit\\der_encode_bit_string.c",
+   "obj": "libtomcrypt-1.17/der_encode_bit_string",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/short_integer/der_encode_short_integer.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\short_integer\\der_encode_short_integer.c",
+   "obj": "libtomcrypt-1.17/der_encode_short_integer",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/integer/der_encode_integer.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\integer\\der_encode_integer.c",
+   "obj": "libtomcrypt-1.17/der_encode_integer",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/boolean/der_encode_boolean.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\boolean\\der_encode_boolean.c",
+   "obj": "libtomcrypt-1.17/der_encode_boolean",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/asn1/der/utctime/der_length_utctime.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\asn1\\der\\utctime\\der_length_utctime.c",
+   "obj": "libtomcrypt-1.17/der_length_utctime",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/pk/pkcs1/pkcs_1_mgf1.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\pk\\pkcs1\\pkcs_1_mgf1.c",
+   "obj": "libtomcrypt-1.17/pkcs_1_mgf1",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/misc/zeromem.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\misc\\zeromem.c",
+   "obj": "libtomcrypt-1.17/zeromem",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/math/rand_prime.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\math\\rand_prime.c",
+   "obj": "libtomcrypt-1.17/rand_prime",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/misc/crypt/crypt_hash_descriptor.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\misc\\crypt\\crypt_hash_descriptor.c",
+   "obj": "libtomcrypt-1.17/crypt_hash_descriptor",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/misc/crypt/crypt_prng_descriptor.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\misc\\crypt\\crypt_prng_descriptor.c",
+   "obj": "libtomcrypt-1.17/crypt_prng_descriptor",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtomcrypt-1.17/src/misc/crypt/crypt_ltc_mp_descriptor.c",
+   "cwd": "libs/libtomcrypt-1.17",
+   "file": "src\\misc\\crypt\\crypt_ltc_mp_descriptor.c",
+   "obj": "libtomcrypt-1.17/crypt_ltc_mp_descriptor",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DLTC_SOURCE",
+    "/DLTM_DESC",
+    "/DUSE_LTM"
+   ],
+   "include": [
+    "{src}/libs/libtomcrypt-1.17/src/headers",
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_init.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_init.c",
+   "obj": "libtommath-0.41/bn_mp_init",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_clear.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_clear.c",
+   "obj": "libtommath-0.41/bn_mp_clear",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_neg.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_neg.c",
+   "obj": "libtommath-0.41/bn_mp_neg",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_copy.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_copy.c",
+   "obj": "libtommath-0.41/bn_mp_copy",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_set_int.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_set_int.c",
+   "obj": "libtommath-0.41/bn_mp_set_int",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_get_int.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_get_int.c",
+   "obj": "libtommath-0.41/bn_mp_get_int",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_cmp.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_cmp.c",
+   "obj": "libtommath-0.41/bn_mp_cmp",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_cmp_d.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_cmp_d.c",
+   "obj": "libtommath-0.41/bn_mp_cmp_d",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_count_bits.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_count_bits.c",
+   "obj": "libtommath-0.41/bn_mp_count_bits",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_cnt_lsb.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_cnt_lsb.c",
+   "obj": "libtommath-0.41/bn_mp_cnt_lsb",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_2expt.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_2expt.c",
+   "obj": "libtommath-0.41/bn_mp_2expt",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_read_radix.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_read_radix.c",
+   "obj": "libtommath-0.41/bn_mp_read_radix",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_toradix.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_toradix.c",
+   "obj": "libtommath-0.41/bn_mp_toradix",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_unsigned_bin_size.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_unsigned_bin_size.c",
+   "obj": "libtommath-0.41/bn_mp_unsigned_bin_size",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_to_unsigned_bin.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_to_unsigned_bin.c",
+   "obj": "libtommath-0.41/bn_mp_to_unsigned_bin",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_read_unsigned_bin.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_read_unsigned_bin.c",
+   "obj": "libtommath-0.41/bn_mp_read_unsigned_bin",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_add.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_add.c",
+   "obj": "libtommath-0.41/bn_mp_add",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_add_d.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_add_d.c",
+   "obj": "libtommath-0.41/bn_mp_add_d",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_sub.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_sub.c",
+   "obj": "libtommath-0.41/bn_mp_sub",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_sub_d.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_sub_d.c",
+   "obj": "libtommath-0.41/bn_mp_sub_d",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_mul.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_mul.c",
+   "obj": "libtommath-0.41/bn_mp_mul",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_mul_d.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_mul_d.c",
+   "obj": "libtommath-0.41/bn_mp_mul_d",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_sqr.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_sqr.c",
+   "obj": "libtommath-0.41/bn_mp_sqr",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_div.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_div.c",
+   "obj": "libtommath-0.41/bn_mp_div",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_div_2.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_div_2.c",
+   "obj": "libtommath-0.41/bn_mp_div_2",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_mod_d.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_mod_d.c",
+   "obj": "libtommath-0.41/bn_mp_mod_d",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_gcd.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_gcd.c",
+   "obj": "libtommath-0.41/bn_mp_gcd",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_lcm.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_lcm.c",
+   "obj": "libtommath-0.41/bn_mp_lcm",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_mulmod.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_mulmod.c",
+   "obj": "libtommath-0.41/bn_mp_mulmod",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_sqrmod.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_sqrmod.c",
+   "obj": "libtommath-0.41/bn_mp_sqrmod",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_invmod.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_invmod.c",
+   "obj": "libtommath-0.41/bn_mp_invmod",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_montgomery_setup.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_montgomery_setup.c",
+   "obj": "libtommath-0.41/bn_mp_montgomery_setup",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_montgomery_calc_normalization.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_montgomery_calc_normalization.c",
+   "obj": "libtommath-0.41/bn_mp_montgomery_calc_normalization",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_montgomery_reduce.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_montgomery_reduce.c",
+   "obj": "libtommath-0.41/bn_mp_montgomery_reduce",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_exptmod.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_exptmod.c",
+   "obj": "libtommath-0.41/bn_mp_exptmod",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_prime_is_prime.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_prime_is_prime.c",
+   "obj": "libtommath-0.41/bn_mp_prime_is_prime",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_grow.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_grow.c",
+   "obj": "libtommath-0.41/bn_mp_grow",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_clamp.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_clamp.c",
+   "obj": "libtommath-0.41/bn_mp_clamp",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_mul_2d.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_mul_2d.c",
+   "obj": "libtommath-0.41/bn_mp_mul_2d",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_zero.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_zero.c",
+   "obj": "libtommath-0.41/bn_mp_zero",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_cmp_mag.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_cmp_mag.c",
+   "obj": "libtommath-0.41/bn_mp_cmp_mag",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_reverse.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_reverse.c",
+   "obj": "libtommath-0.41/bn_reverse",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_div_d.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_div_d.c",
+   "obj": "libtommath-0.41/bn_mp_div_d",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_init_copy.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_init_copy.c",
+   "obj": "libtommath-0.41/bn_mp_init_copy",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_div_2d.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_div_2d.c",
+   "obj": "libtommath-0.41/bn_mp_div_2d",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_s_mp_sub.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_s_mp_sub.c",
+   "obj": "libtommath-0.41/bn_s_mp_sub",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_s_mp_add.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_s_mp_add.c",
+   "obj": "libtommath-0.41/bn_s_mp_add",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_s_mp_mul_digs.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_s_mp_mul_digs.c",
+   "obj": "libtommath-0.41/bn_s_mp_mul_digs",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_fast_s_mp_mul_digs.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_fast_s_mp_mul_digs.c",
+   "obj": "libtommath-0.41/bn_fast_s_mp_mul_digs",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_karatsuba_mul.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_karatsuba_mul.c",
+   "obj": "libtommath-0.41/bn_mp_karatsuba_mul",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_toom_mul.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_toom_mul.c",
+   "obj": "libtommath-0.41/bn_mp_toom_mul",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_s_mp_sqr.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_s_mp_sqr.c",
+   "obj": "libtommath-0.41/bn_s_mp_sqr",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_fast_s_mp_sqr.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_fast_s_mp_sqr.c",
+   "obj": "libtommath-0.41/bn_fast_s_mp_sqr",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_karatsuba_sqr.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_karatsuba_sqr.c",
+   "obj": "libtommath-0.41/bn_mp_karatsuba_sqr",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_toom_sqr.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_toom_sqr.c",
+   "obj": "libtommath-0.41/bn_mp_toom_sqr",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_exch.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_exch.c",
+   "obj": "libtommath-0.41/bn_mp_exch",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_rshd.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_rshd.c",
+   "obj": "libtommath-0.41/bn_mp_rshd",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_lshd.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_lshd.c",
+   "obj": "libtommath-0.41/bn_mp_lshd",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_init_size.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_init_size.c",
+   "obj": "libtommath-0.41/bn_mp_init_size",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_abs.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_abs.c",
+   "obj": "libtommath-0.41/bn_mp_abs",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_clear_multi.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_clear_multi.c",
+   "obj": "libtommath-0.41/bn_mp_clear_multi",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_init_multi.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_init_multi.c",
+   "obj": "libtommath-0.41/bn_mp_init_multi",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_mod.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_mod.c",
+   "obj": "libtommath-0.41/bn_mp_mod",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_invmod_slow.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_invmod_slow.c",
+   "obj": "libtommath-0.41/bn_mp_invmod_slow",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_fast_mp_invmod.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_fast_mp_invmod.c",
+   "obj": "libtommath-0.41/bn_fast_mp_invmod",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_mul_2.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_mul_2.c",
+   "obj": "libtommath-0.41/bn_mp_mul_2",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_set.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_set.c",
+   "obj": "libtommath-0.41/bn_mp_set",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_fast_mp_montgomery_reduce.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_fast_mp_montgomery_reduce.c",
+   "obj": "libtommath-0.41/bn_fast_mp_montgomery_reduce",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_exptmod_fast.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_exptmod_fast.c",
+   "obj": "libtommath-0.41/bn_mp_exptmod_fast",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_s_mp_exptmod.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_s_mp_exptmod.c",
+   "obj": "libtommath-0.41/bn_s_mp_exptmod",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_reduce_is_2k.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_reduce_is_2k.c",
+   "obj": "libtommath-0.41/bn_mp_reduce_is_2k",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_dr_is_modulus.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_dr_is_modulus.c",
+   "obj": "libtommath-0.41/bn_mp_dr_is_modulus",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_reduce_is_2k_l.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_reduce_is_2k_l.c",
+   "obj": "libtommath-0.41/bn_mp_reduce_is_2k_l",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_prime_miller_rabin.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_prime_miller_rabin.c",
+   "obj": "libtommath-0.41/bn_mp_prime_miller_rabin",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_prime_is_divisible.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_prime_is_divisible.c",
+   "obj": "libtommath-0.41/bn_mp_prime_is_divisible",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_div_3.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_div_3.c",
+   "obj": "libtommath-0.41/bn_mp_div_3",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_mod_2d.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_mod_2d.c",
+   "obj": "libtommath-0.41/bn_mp_mod_2d",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_reduce_2k.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_reduce_2k.c",
+   "obj": "libtommath-0.41/bn_mp_reduce_2k",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_reduce_2k_setup.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_reduce_2k_setup.c",
+   "obj": "libtommath-0.41/bn_mp_reduce_2k_setup",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_dr_reduce.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_dr_reduce.c",
+   "obj": "libtommath-0.41/bn_mp_dr_reduce",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_dr_setup.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_dr_setup.c",
+   "obj": "libtommath-0.41/bn_mp_dr_setup",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_reduce_2k_l.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_reduce_2k_l.c",
+   "obj": "libtommath-0.41/bn_mp_reduce_2k_l",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_reduce_2k_setup_l.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_reduce_2k_setup_l.c",
+   "obj": "libtommath-0.41/bn_mp_reduce_2k_setup_l",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_reduce.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_reduce.c",
+   "obj": "libtommath-0.41/bn_mp_reduce",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_reduce_setup.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_reduce_setup.c",
+   "obj": "libtommath-0.41/bn_mp_reduce_setup",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_s_mp_mul_high_digs.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_s_mp_mul_high_digs.c",
+   "obj": "libtommath-0.41/bn_s_mp_mul_high_digs",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_fast_s_mp_mul_high_digs.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_fast_s_mp_mul_high_digs.c",
+   "obj": "libtommath-0.41/bn_fast_s_mp_mul_high_digs",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bncore.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bncore.c",
+   "obj": "libtommath-0.41/bncore",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_prime_tab.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_prime_tab.c",
+   "obj": "libtommath-0.41/bn_prime_tab",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  },
+  {
+   "source": "libs/libtommath-0.41/bn_mp_radix_smap.c",
+   "cwd": "libs/libtommath-0.41",
+   "file": "bn_mp_radix_smap.c",
+   "obj": "libtommath-0.41/bn_mp_radix_smap",
+   "kind": "library",
+   "flags": [
+    "/nologo",
+    "/c",
+    "/TC",
+    "/O2",
+    "/Ob1",
+    "/MT",
+    "/GS",
+    "/Gy",
+    "/GF",
+    "/DWIN32",
+    "/DNDEBUG",
+    "/DMP_PREC=64"
+   ],
+   "include": [
+    "{src}/libs/libtommath-0.41"
+   ],
+   "library": "all_static.lib"
+  }
+ ],
+ "mss32_import_lib": {
+  "dll": "mss32.dll",
+  "note": "Built from our own export list (exports 0..40) via VC8 cl.exe/lib.exe so _AIL_WAV_info@8 gets hint 40; contains no RAD/Miles files.",
+  "exports": [
+   "AIL_debug_printf",
+   "AIL_sprintf",
+   "DLSClose",
+   "DLSCompactMemory",
+   "DLSGetInfo",
+   "DLSLoadFile",
+   "DLSLoadMemFile",
+   "DLSMSSOpen",
+   "DLSSetAttribute",
+   "DLSUnloadAll",
+   "DLSUnloadFile",
+   "RIB_alloc_provider_handle",
+   "RIB_enumerate_interface",
+   "RIB_error",
+   "RIB_find_file_provider",
+   "RIB_free_provider_handle",
+   "RIB_free_provider_library",
+   "RIB_load_provider_library",
+   "RIB_register_interface",
+   "RIB_request_interface",
+   "RIB_request_interface_entry",
+   "RIB_type_string",
+   "RIB_unregister_interface",
+   "_AIL_3D_distance_factor@4",
+   "_AIL_3D_doppler_factor@4",
+   "_AIL_3D_rolloff_factor@4",
+   "_AIL_DLS_close@8",
+   "_AIL_DLS_compact@4",
+   "_AIL_DLS_get_info@12",
+   "_AIL_DLS_load_file@12",
+   "_AIL_DLS_load_memory@12",
+   "_AIL_DLS_open@28",
+   "_AIL_DLS_sample_handle@4",
+   "_AIL_DLS_unload@8",
+   "_AIL_HWND@0",
+   "_AIL_MIDI_handle_reacquire@4",
+   "_AIL_MIDI_handle_release@4",
+   "_AIL_MIDI_to_XMI@20",
+   "_AIL_MMX_available@0",
+   "_AIL_WAV_file_write@20",
+   "_AIL_WAV_info@8"
+  ]
+ },
+ "link": {
+  "flags": [
+   "/NOLOGO",
+   "/SUBSYSTEM:CONSOLE,4.0",
+   "/MACHINE:X86",
+   "/INCREMENTAL:NO",
+   "/DEBUG",
+   "/STACK:1048576,4096",
+   "/HEAP:1048576,4096",
+   "/FILEALIGN:4096",
+   "/FIXED",
+   "/BASE:0x400000",
+   "/MANIFEST:NO",
+   "/OPT:REF",
+   "/OPT:ICF",
+   "/PDBALTPATH:C:\\trees\\cod3-pc\\cod3-modtools\\cod3src\\linker\\linker_pc\\Release\\linker_pc.pdb"
+  ],
+  "libraries": [
+   "mss32.lib",
+   "winmm.lib",
+   "{dxsdk}/Lib/x86/d3dx9.lib",
+   "kernel32.lib",
+   "user32.lib",
+   "gdi32.lib",
+   "advapi32.lib",
+   "all_static.lib"
+  ],
+  "manifest": "src/linker/linker_pc/linker_pc.manifest"
+ },
+ "stamp": {
+  "coff_time_date_stamp": "4f818447",
+  "debug_time_date_stamps": [
+   "4f818447"
+  ],
+  "codeview_guid_age": "957e853090bbfc43962ac9691172124604000000"
+ },
+ "toolchain": {
+  "vc": {
+   "bin/cl.exe": "71c93ca5bddc9b2816d0e053cac2b952f926f6b9321fab6b1ab6e8603621324c",
+   "bin/c1.dll": "be425bf69704a3717a0265574a357cc64e7daf42ae269c30ba5cda651e244254",
+   "bin/c1xx.dll": "391b9d99bfd3566922623b156e38b7e3f780f2a18fdaa440982ad09961297b0d",
+   "bin/c2.dll": "497d1ffe57f75db8b458167bdea475f3962829e139b355a2672a4ef51c716413",
+   "bin/link.exe": "16beda175e8e83f45187c0cd18eed06d0ec26a401d0bbc3544074c57eeebaff5",
+   "bin/lib.exe": "5053e465028f01a5ab36709d702dd6e31233e451a4a71a59ea9efd7a7a304090",
+   "lib/libcmt.lib": "3bc6c5b90f8507964839fd0264d8565c3b766d01f9efcad336532a11e8f06ac3",
+   "lib/libcpmt.lib": "e1b17cb213bfcf77e3c0988f8cb33ec8be143872d1c52de62c5da07ea1eb8031",
+   "lib/oldnames.lib": "321bcc7062455d96193333fe291e77e10d5c96616c40dec1784161c6a2bdbe82"
+  },
+  "ide": {
+   "mspdb80.dll": "92e4d5684040e87abe599db87d79cf1d75e7ab07726c590996b9c32242bc9d0e",
+   "mspdbcore.dll": "75df53ed64493816388aff9cf4bbf8c87aa9cbf461df5038770ef632269c558e",
+   "mspdbsrv.exe": "a216a6a07adb23894bef5f658a9b12adc14b1f471eac73abb53e8d54cdff1e4f",
+   "msobj80.dll": "02747cf37e2c8303d6d7c62bcdd83a458b52b62fa302c11038a6fea44a085edd"
+  },
+  "sdk": {
+   "Bin/mt.exe": "b7ecda46632b28085f7e40f78c97d86118d6e42607647e6fb746e75759ca37cb",
+   "Lib/kernel32.lib": "42a96eb7aac53303254d4a5e061e94429d436dab353ff37774314c31dee4e6f2",
+   "Lib/user32.lib": "ad95124a0182d955a0065f5817ee92746f602d0535a1c359a2789c422b830c2a",
+   "Lib/gdi32.lib": "f4406a901fd94faa227058c6366d62a3f8ef26de0f44abe51e456056552643de",
+   "Lib/winmm.lib": "7964d85ac35ba37829058093927ba0f22c08b5d506c512b552c54bc1a2db6202",
+   "Lib/advapi32.lib": "6c48cbfa0d4c01a86790b869f008c8af08cba4fc6b6d4ec617463e4be14b7acd"
+  },
+  "dxsdk": {
+   "Lib/x86/d3dx9.lib": "691c3241492bac2ba3aab5fcfcdeb9fa42a4bbd481c0232d5c70f486991ea7b1",
+   "Include/d3dx9.h": "22090a940c1a24ff99205d793ae577e62e700408da3f5925ba17c3739bca2e3a",
+   "Include/d3dx9shader.h": "081c2ddbdff429374af9e633e16bcf9828ddbf075c5098f3d8421761a5311382",
+   "Include/d3d9.h": "18aaa7684f47809cc87eb3d9fd986ae9959af2f2092a1e4a0fe1562c1329d95f"
+  }
+ },
+ "vc_headers": {
+  "algorithm": "d008196caa36616e9ec293f7bb18180f42a0d0a9d3502e23abb82cdc21aaf752",
+  "memory": "7d184cf1d2490d7b4bfc182133ffbf7af1afc2d9eeecc7cb9b956128f144678b",
+  "iterator": "f1d82b5e7493a989ef9404d95f3ded970e09853e077779a93df21d3165bb646f",
+  "xutility": "104560e2ad5e433eb62c06d70882534306ba345f5f74e6907a6b270df3bd7cea",
+  "climits": "b90eeb303a53225b36facb9d6533f19292135757aa5abbda8bc19bdd6fb8c64a",
+  "yvals.h": "959a1884035661554ff621f8c11be26f6739cbc145746377a4c0029787ac60b1",
+  "crtdefs.h": "0f51953203447b463edb22fd75519a38d50d008a84c306c419f5c483393eb6cd",
+  "sal.h": "a9068ede2780f8540d38dd2944b976d7c1f148b7c63ac26a60e9ed04a8514294",
+  "vadefs.h": "aae1adc7f057aa349aafd6e78388f3065516cacd3ab1e1adb175d5f269d2b8a2",
+  "use_ansi.h": "672019e959d8cdd9e9bf216e6c74bed0189986c5b8659f2462c7902e1e3f003b",
+  "limits.h": "e09806e752e15f8ed59acc70780558f0be2c96c5f2966f456dff524f3acf3138",
+  "utility": "70b124927b805b6388941da4f41fa3381e8e9e13f8d91931f6c41763360f7965",
+  "iosfwd": "4effcc12db686b11b53a91fe397d0ae659cedeae15a174785392261f54a5cb5e",
+  "cstdio": "423d229becdd75f00e3e1c230c27e5c75c7641555a2986001cde80c86f0e11d6",
+  "stdio.h": "a3059c3245e8269d2151dd66461475e220193ea22edc6301e3d35a51576c1485",
+  "swprintf.inl": "d92946b2263736a620b151ae80a1e7f4963112f72b1e6257b021e7c33d0dbf3f",
+  "cstring": "7b55398612691dcdc60309b62d8c41cb0cbf6f9bf131702b63babb7440ce243a",
+  "string.h": "13c78bda0adac191e15f79dac962f64712fcab022497ca78d54d96d243bedcd0",
+  "cwchar": "caee580f20160a2b60d2afff9888eedfe5684708680037ff3eb0987a4f8686fd",
+  "wchar.h": "03b4130eaaeb52da84ad0d6cef11102b713e3cda383d471fc7d53630ae26d6ef",
+  "wtime.inl": "4be4fa6b7531a938b4ca936fdb8149e2388878251f6b87a568f445e6eccd8762",
+  "xstddef": "965b7cd738ab5786c5247be13c1f5399bf13ef9864e05598bb03476483bc5e91",
+  "cstddef": "787847a968fc7f3d569f22e1528b4bae70f101f6fd53abc23672fc44e8bbf590",
+  "stddef.h": "ba1ed05bc62f0795bf0e78444b8d3605a66693ee8d58eb9c28849c82913c836f",
+  "crtdbg.h": "bf45923ca0e4b02acc6ce1028e7af9c98e8e21464f98e16da1a5670eaf09a9b2",
+  "xmemory": "83a2121ebc455b25493a689a4fb299db0ca848ffc29668159bc9fb5faa95e50b",
+  "cstdlib": "9a9937be6b6905cd05d403e805f34d8d7e90ba13877cf07c7349a8aeae7a773a",
+  "stdlib.h": "0438b0843b727f06110a6a3af2068629dcefaa5b836ffe97041b16115e4a9c14",
+  "exception": "9a96028515808d3390dfe3ef14eb16fb881dd8ff133090d7bce6892466193ac6",
+  "eh.h": "b9514eda967ed438cba6315e8c656c54829fa4d4037045a5417ba8c612cb35be",
+  "malloc.h": "3eec6ce7b20a0b7e4991e683544a55d979768ba6b2e1ada20d482f337f7281a1",
+  "new": "f780d7ea19c2a9666ae5ad3ad7cc9e42d2fc91b0a182d48dbc4d40489c5f4a61",
+  "ctype.h": "9fc983b73ea910247b5f96bd59073b42df285c894784d6422ba137e287aeb7f5",
+  "float.h": "4e43aab4d3f75faeb32298068eaee3f0af7d9243ba453b6ba792f946b876b3ce",
+  "crtwrn.h": "1db1f302b726b3d9b0f34947688e29d9996dfec1468ff44c3e3797ea8a6ddcf5",
+  "stdarg.h": "df1a7532a769f3d266eaa8e68215066910d2e07d31a6ca19081150d73e4d5fe7",
+  "math.h": "3cdf840fdb5db5a4c98fb849b6247f0f74dbd3071620ab218634d2c9ab58b791",
+  "map": "0ad4a4e16beeebaccd2812efcf7490041818b2e98da66587a95c114c871eb786",
+  "set": "2b499ce5a1e90e6c947de3d2bb30449accced8435a5ad11579f98af9d7078822",
+  "vector": "883848802b49aa4160509b744f37d18a459d31c2c880ae3de3f113fed850c8e5",
+  "string": "25ce0f69d1153f7379b909b033a2cef4c22792afd3bdf70e33c7e2dbfee992ab",
+  "xtree": "f9c1671c4378a731f32ce8f4c388daad46c4e13fc3980112fdf24f8bd06d3209",
+  "xstring": "c1a068968165290d000d554340d9c4e7e123c47ea619ad05d1c8f4e719c05922"
+ }
+}

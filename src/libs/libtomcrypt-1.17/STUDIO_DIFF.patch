@@ -1,0 +1,85 @@
+--- a/src/headers/tomcrypt_custom.h
++++ b/src/headers/tomcrypt_custom.h
+@@ -126,6 +126,7 @@
+ /* #define LTC_NO_BSWAP */
+ 
+ /* ---> Symmetric Block Ciphers <--- */
++#define LTC_NO_CIPHERS
+ #ifndef LTC_NO_CIPHERS
+ 
+ #define LTC_BLOWFISH
+@@ -161,6 +162,7 @@
+ 
+ 
+ /* ---> Block Cipher Modes of Operation <--- */
++#define LTC_NO_MODES
+ #ifndef LTC_NO_MODES
+ 
+ #define LTC_CFB_MODE
+@@ -187,6 +189,8 @@
+ #endif /* LTC_NO_MODES */
+ 
+ /* ---> One-Way Hash Functions <--- */
++#define LTC_NO_HASHES
++#define LTC_SHA256
+ #ifndef LTC_NO_HASHES 
+ 
+ #define LTC_CHC_HASH
+@@ -208,6 +212,7 @@
+ #endif /* LTC_NO_HASHES */
+ 
+ /* ---> MAC functions <--- */
++#define LTC_NO_MACS
+ #ifndef LTC_NO_MACS
+ 
+ #define LTC_HMAC
+@@ -248,6 +253,8 @@
+ #define LTC_BASE64
+ 
+ /* --> Pseudo Random Number Generators <--- */
++#define LTC_NO_PRNGS
++#define LTC_SPRNG
+ #ifndef LTC_NO_PRNGS
+ 
+ /* Yarrow */
+@@ -287,7 +294,7 @@
+ #ifndef LTC_NO_MATH
+ 
+ /* LibTomMath */
+-/* #define LTM_LTC_DESC */
++#define LTM_DESC
+ 
+ /* TomsFastMath */
+ /* #define TFM_LTC_DESC */
+@@ -295,6 +302,8 @@
+ #endif /* LTC_NO_MATH */
+ 
+ /* ---> Public Key Crypto <--- */
++#define LTC_NO_PK
++#define LTC_MRSA
+ #ifndef LTC_NO_PK
+ 
+ /* Include RSA support */
+
+--- a/src/headers/tomcrypt_pk.h
++++ b/src/headers/tomcrypt_pk.h
+@@ -12,7 +12,7 @@
+ 
+ /* Min and Max RSA key sizes (in bits) */
+ #define MIN_RSA_SIZE 1024
+-#define MAX_RSA_SIZE 4096
++#define MAX_RSA_SIZE 2048
+ 
+ /** RSA LTC_PKCS style key */
+ typedef struct Rsa_key {
+
+--- a/src/prngs/rng_get_bytes.c
++++ b/src/prngs/rng_get_bytes.c
+@@ -88,6 +88,7 @@
+ 
+ /* Try the Microsoft CSP */
+ #if defined(WIN32) || defined(WINCE)
++#undef _WIN32_WINNT
+ #define _WIN32_WINNT 0x0400
+ #ifdef WINCE
+    #define UNDER_CE
